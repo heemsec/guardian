@@ -1,0 +1,76 @@
+# Local secrets, editor state, and build junk.
+# Do not ignore paths this repo tracks on purpose:
+#   blocklist.txt, allowlist.txt
+#   heartbeat.json (device heartbeat at the repo root)
+#   stats/ (stats/README.md and stats/YYYY-MM-DD.json from the device)
+
+# Environment files and credentials
+.env*
+*.key
+*.pem
+*.p12
+*.pfx
+*.keystore
+*.ppk
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.secret
+*.credentials
+credentials.json
+credentials.yaml
+credentials.yml
+client_secret*.json
+service-account*.json
+secrets.json
+auth.json
+token.json
+.netrc
+secrets/
+credentials/
+
+# macOS / Windows
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+.vs/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+.emacs.desktop
+.emacs.desktop.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs
+*.log
+logs/
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+*.orig
+tmp/
+temp/
+.tmp/
+.cache/
